@@ -2,6 +2,19 @@
 
 A big-screen home for your Windows PC. Your games, apps, YouTube, Spotify, calendar and weather in one place, made for a mouse, keyboard or controller.
 
+![The 3D Game Room, with games as boxes on wooden shelves](pictures/game-room.jpg)
+
+*The games in this picture are made up. Yours show their own covers.*
+
+## What's inside
+
+- **Game Room:** your games stand on the shelves of a 3D room. Take a box out, turn it around, and play. A simple list is there too.
+- **Game Mode and in-game overlay:** quiet the PC while you play, and see time, speed and temperature on top of your game.
+- **Trophies:** earned from your own play time.
+- **Music, YouTube, calendar, weather and friends online**, without leaving the couch.
+- **Phone remote:** scan a code and use your phone, on the same Wi-Fi.
+- **Voice assistant**, if you want one.
+
 ## Install
 
 You need Windows 10 or 11 (64-bit).
